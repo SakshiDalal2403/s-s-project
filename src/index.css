@@ -1,0 +1,157 @@
+
+
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #f5f7fa; /* softer background */
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.header {
+  text-align: center;
+  padding: 1rem;
+  background: linear-gradient(90deg, #0d6efd, #6610f2); /* gradient header */
+  color: white;
+  font-size: 1.5rem;
+  font-weight: 600;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.main-content {
+  display: flex;
+  flex: 1;
+}
+
+.sidebar {
+  width: 250px;
+  background-color: #ffffff;
+  padding: 1rem;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.15);
+  border-radius: 8px 0 0 8px;
+}
+
+.controls {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.control-group label {
+  font-weight: 500;
+  display: block;
+  margin-bottom: 0.3rem;
+  color: #333;
+}
+
+.control-group input,
+.control-group select {
+  width: 100%;
+  padding: 0.4rem;
+  margin-bottom: 0.5rem;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  transition: all 0.2s ease;
+}
+
+.control-group input:focus,
+.control-group select:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 5px rgba(13,110,253,0.5);
+  outline: none;
+}
+
+.buttons button {
+  width: 100%;
+  padding: 0.6rem;
+  margin-top: 0.3rem;
+  cursor: pointer;
+  font-weight: 600;
+  background: linear-gradient(90deg, #0d6efd, #6610f2);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+.buttons button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.buttons button:disabled {
+  background-color: #999;
+  cursor: not-allowed;
+}
+
+.visualizer {
+  flex: 1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 2px;
+  padding: 1rem;
+  background: linear-gradient(120deg, #e5e5e5, #d1d1d1);
+  overflow-x: auto;
+  border-radius: 0 8px 8px 0;
+}
+
+.bar-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.bar {
+  width: 20px;
+  background: linear-gradient(45deg, #00f5a0, #00d2ff, #ff00c8);
+  background-size: 300% 300%;
+  animation: gradientAnimation 3s ease infinite;
+  transition: all 0.3s ease;
+}
+
+.bar:hover {
+  transform: scale(1.1);
+  filter: brightness(1.2);
+}
+
+.bar-label {
+  font-size: 0.7rem;
+  margin-bottom: 0.2rem;
+  color: white;
+}
+
+.footer {
+  text-align: center;
+  padding: 0.5rem;
+  background: linear-gradient(90deg, #0d6efd, #6610f2);
+  color: white;
+  font-weight: 500;
+}
+
+/* Gradient animation for bars */
+@keyframes gradientAnimation {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+
+.visualizer {
+  flex: 1;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 2px;
+  padding: 1rem;
+  background: linear-gradient(120deg, #2c2c2c, #1a1a1a); /* dark background */
+  overflow-x: auto;
+  border-radius: 0 8px 8px 0;
+}
+
+
